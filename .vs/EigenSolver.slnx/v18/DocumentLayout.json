@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\models\\eigenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:models\\eigenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\algorithms\\polynomialsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:algorithms\\polynomialsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\algorithms\\matrixmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:algorithms\\matrixmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\algorithms\\danilevskysolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:algorithms\\danilevskysolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|c:\\users\\zuckonit\\desktop\\eigensolver (3)\\eigensolver\\algorithms\\leverrierfaddeev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C18B4D-B7A8-9AE9-F8B8-5765D3B10948}|EigenSolver.csproj|solutionrelative:algorithms\\leverrierfaddeev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EigenResult.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Models\\EigenResult.cs",
+              "RelativeDocumentMoniker": "Models\\EigenResult.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Models\\EigenResult.cs",
+              "RelativeToolTip": "Models\\EigenResult.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:13:38.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:13:19.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PolynomialSolver.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\PolynomialSolver.cs",
+              "RelativeDocumentMoniker": "Algorithms\\PolynomialSolver.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\PolynomialSolver.cs",
+              "RelativeToolTip": "Algorithms\\PolynomialSolver.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAUwEIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:09:55.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MatrixMath.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\MatrixMath.cs",
+              "RelativeDocumentMoniker": "Algorithms\\MatrixMath.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\MatrixMath.cs",
+              "RelativeToolTip": "Algorithms\\MatrixMath.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAADwvxABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:09:54.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeverrierFaddeev.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\LeverrierFaddeev.cs",
+              "RelativeDocumentMoniker": "Algorithms\\LeverrierFaddeev.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\LeverrierFaddeev.cs",
+              "RelativeToolTip": "Algorithms\\LeverrierFaddeev.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:09:54.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DanilevskySolver.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\DanilevskySolver.cs",
+              "RelativeDocumentMoniker": "Algorithms\\DanilevskySolver.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Algorithms\\DanilevskySolver.cs",
+              "RelativeToolTip": "Algorithms\\DanilevskySolver.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwIgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:09:52.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Zuckonit\\Desktop\\EigenSolver (3)\\EigenSolver\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Forms\\MainForm.cs",
+              "ViewState": "AgIAAOcDAAAAAAAAAAAqwPADAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:44:51.088Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

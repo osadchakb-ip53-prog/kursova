@@ -1,0 +1,30 @@
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.exe
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.deps.json
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.runtimeconfig.json
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.dll
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.pdb
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.AssemblyInfoInputs.cache
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.AssemblyInfo.cs
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.csproj.CoreCompileInputs.cache
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.dll
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\refint\EigenSolver.dll
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.pdb
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.genruntimeconfig.cache
+C:\Users\Zuckonit\Desktop\EigenSolver (3)\EigenSolver\obj\Debug\net6.0-windows\ref\EigenSolver.dll
+C:\Users\Каріна\ОП\kursova\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.exe
+C:\Users\Каріна\ОП\kursova\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.deps.json
+C:\Users\Каріна\ОП\kursova\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.runtimeconfig.json
+C:\Users\Каріна\ОП\kursova\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.dll
+C:\Users\Каріна\ОП\kursova\EigenSolver\bin\Debug\net6.0-windows\EigenSolver.pdb
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.AssemblyInfoInputs.cache
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.AssemblyInfo.cs
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.csproj.CoreCompileInputs.cache
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.dll
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\refint\EigenSolver.dll
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.pdb
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.genruntimeconfig.cache
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\ref\EigenSolver.dll
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.Forms.MainForm.resources
+C:\Users\Каріна\ОП\kursova\EigenSolver\obj\Debug\net6.0-windows\EigenSolver.csproj.GenerateResource.cache
